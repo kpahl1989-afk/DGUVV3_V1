@@ -26,7 +26,9 @@ Steuerung echter Geräte, Konten, Cloud, Änderungen an der DGUV-V3-App (`/index
 3. Native App: bester Gerätezugriff, aber Stores und getrennte Plattformen.
 
 ## Entscheidungen des Entwicklers
-- Vanilla JS als ES-Module in `smart-home/`, keine Laufzeit-Abhängigkeiten, keine CDN-Aufrufe.
+- Vanilla JS als klassische Skripte (läuft auch per Doppelklick ohne Server) in `smart-home/`, keine Laufzeit-Abhängigkeiten, keine CDN-Aufrufe.
 - Reine Logik (`store.js`) ist von der Oberfläche (`app.js`) getrennt und mit `node --test` getestet.
 - Schaltbefehle laufen über einen Adapter (`adapters.js`): `DemoAdapter` jetzt,
   Übersetzung in Home-Assistant-Dienstaufrufe vorbereitet und getestet, aber nicht verbunden.
+- Leitidee der Optik: Haus im Querschnitt auf der Startseite; Farbe kommt nur von eingeschalteten Geräten.
+- Steckdosen lassen sich als „immer an“ markieren (Kühlschrank, Router); „Alles aus“ überspringt sie.

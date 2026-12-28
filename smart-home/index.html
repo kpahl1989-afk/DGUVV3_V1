@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mein Zuhause</title>
+<meta name="claude:search" content="Smart-Home-App auf Deutsch: ein Haus im Querschnitt zeigt Lampen, Rollläden und Heizungen live. Geräte, Räume und Szenen anlegen, schalten und sortieren. Demo mit Beispielgeräten, steuert keine echten Geräte.">
+<meta name="theme-color" content="#c9dfe6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f2733" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app"></div>
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="store.js"></script>
+<script src="adapters.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
